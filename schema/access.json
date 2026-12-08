@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ctcccloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.ctcccloud-smartdns.access.accessKeyId.label",
+        "placeholderKey": "plugin.ctcccloud-smartdns.access.accessKeyId.placeholder",
+        "tooltipKey": "plugin.ctcccloud-smartdns.access.accessKeyId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "secretAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.ctcccloud-smartdns.access.secretAccessKey.label",
+        "placeholderKey": "plugin.ctcccloud-smartdns.access.secretAccessKey.placeholder",
+        "tooltipKey": "plugin.ctcccloud-smartdns.access.secretAccessKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}
