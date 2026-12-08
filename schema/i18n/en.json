@@ -1,4 +1,11 @@
 {
   "plugin.ctcccloud-smartdns.name": "China Telecom StateCloud - Smart DNS",
-  "plugin.ctcccloud-smartdns.description": "ACME DNS-01 via China Telecom StateCloud - Smart DNS."
+  "plugin.ctcccloud-smartdns.description": "ACME DNS-01 via China Telecom StateCloud - Smart DNS.",
+  "plugin.ctcccloud-smartdns.access.name": "China Telecom StateCloud",
+  "plugin.ctcccloud-smartdns.access.accessKeyId.label": "CTCC StateCloud AccessKeyID",
+  "plugin.ctcccloud-smartdns.access.accessKeyId.placeholder": "Please enter CTCC StateCloud AccessKeyID",
+  "plugin.ctcccloud-smartdns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://www.ctyun.cn/document/10015882/10015953\" target=\"_blank\">https://www.ctyun.cn/document/10015882/10015953</a>",
+  "plugin.ctcccloud-smartdns.access.secretAccessKey.label": "CTCC StateCloud SecretAccessKey",
+  "plugin.ctcccloud-smartdns.access.secretAccessKey.placeholder": "Please enter CTCC StateCloud SecretAccessKey",
+  "plugin.ctcccloud-smartdns.access.secretAccessKey.tooltip": "For more information, see <a href=\"https://www.ctyun.cn/document/10015882/10015953\" target=\"_blank\">https://www.ctyun.cn/document/10015882/10015953</a>"
 }

@@ -1,4 +1,11 @@
 {
   "plugin.ctcccloud-smartdns.name": "天翼云 - 智能 DNS",
-  "plugin.ctcccloud-smartdns.description": "通过 天翼云 - 智能 DNS 完成 ACME DNS-01 验证。"
+  "plugin.ctcccloud-smartdns.description": "通过 天翼云 - 智能 DNS 完成 ACME DNS-01 验证。",
+  "plugin.ctcccloud-smartdns.access.name": "天翼云",
+  "plugin.ctcccloud-smartdns.access.accessKeyId.label": "天翼云 AccessKeyID",
+  "plugin.ctcccloud-smartdns.access.accessKeyId.placeholder": "请输入天翼云 AccessKeyID",
+  "plugin.ctcccloud-smartdns.access.accessKeyId.tooltip": "这是什么？请参阅 <a href=\"https://www.ctyun.cn/document/10015882/10015953\" target=\"_blank\">https://www.ctyun.cn/document/10015882/10015953</a>",
+  "plugin.ctcccloud-smartdns.access.secretAccessKey.label": "天翼云 SecretAccessKey",
+  "plugin.ctcccloud-smartdns.access.secretAccessKey.placeholder": "请输入天翼云 SecretAccessKey",
+  "plugin.ctcccloud-smartdns.access.secretAccessKey.tooltip": "这是什么？请参阅 <a href=\"https://www.ctyun.cn/document/10015882/10015953\" target=\"_blank\">https://www.ctyun.cn/document/10015882/10015953</a>"
 }
